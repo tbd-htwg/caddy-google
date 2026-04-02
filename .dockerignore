@@ -1,0 +1,17 @@
+# Git and CI
+.git/
+.github/
+
+# Deploy/runtime (mounted on the host, not baked into the image)
+static/
+logs/
+
+compose.yaml
+Caddyfile
+Caddyfile.example
+README.md
+
+# Local env and logs
+.env
+.env.*
+*.log
