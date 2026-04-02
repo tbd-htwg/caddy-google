@@ -9,6 +9,8 @@ services:
       - HETZNER_API_TOKEN=${HETZNER_API_TOKEN}
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:Z
+      - ./data:/data:rw,Z
+      - ./config:/config:rw,Z
       - ./static:/srv/static:ro,Z
       - ./logs:/var/log/caddy:rw,Z
     networks:
