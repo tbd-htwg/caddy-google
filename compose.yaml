@@ -1,0 +1,16 @@
+services:
+  caddy:
+    image: ghcr.io/Cloud-Application-Dev-Team-TBD/caddy-hetzner:latest
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      - CADDY_DOMAIN=yourdomain.com
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile
+    networks:
+      - caddy-network
+
+networks:
+  caddy-network:
+    driver: bridge
