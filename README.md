@@ -10,7 +10,7 @@ Pushes to GitHub Container Registry on every push to `main` (and via **Actions â
 
 ## Deploy
 
-Copy `compose.yaml`, a `./Caddyfile`, `./static` (site root), and `./logs` (empty folder is fine; Caddy writes `access.log` there). Start from [`Caddyfile.example`](Caddyfile.example) if you need a template. Set `CADDY_DOMAIN` and `HETZNER_API_TOKEN` (e.g. in a `.env` file next to compose; see `compose.yaml`). Adjust the image name in `compose.yaml` if the registry path differs, then:
+Copy `docker-compose.yml`, a `./Caddyfile`, `./static` (site root), and `./logs` (empty folder is fine; Caddy writes `access.log` there). Start from [`Caddyfile.example`](Caddyfile.example) if you need a template. Copy [`.env.example`](.env.example) to `.env` and set `HETZNER_API_TOKEN` (and optionally `CADDY_DOMAIN`). Docker Compose loads `.env` next to the compose file for `${VAR}` substitution. Adjust the image name in `docker-compose.yml` if the registry path differs, then:
 
 ```bash
 docker compose pull && docker compose up -d

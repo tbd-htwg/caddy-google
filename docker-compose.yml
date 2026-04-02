@@ -5,7 +5,7 @@ services:
       - "80:80"
       - "443:443"
     environment:
-      - CADDY_DOMAIN=yourdomain.com
+      - CADDY_DOMAIN=${CADDY_DOMAIN:-yourdomain.com}
       - HETZNER_API_TOKEN=${HETZNER_API_TOKEN}
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:Z

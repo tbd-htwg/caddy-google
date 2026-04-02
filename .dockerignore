@@ -6,7 +6,7 @@
 static/
 logs/
 
-compose.yaml
+docker-compose.yml
 Caddyfile
 Caddyfile.example
 README.md

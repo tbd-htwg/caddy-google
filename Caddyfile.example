@@ -1,4 +1,4 @@
-# Copy to Caddyfile. Mount ./static -> /srv/static and ./logs -> /var/log/caddy (see compose.yaml).
+# Copy to Caddyfile. Mount ./static -> /srv/static and ./logs -> /var/log/caddy (see docker-compose.yml).
 # Set CADDY_DOMAIN and HETZNER_API_TOKEN for DNS-01 TLS.
 
 {
