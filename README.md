@@ -6,7 +6,7 @@ Custom [Caddy](https://caddyserver.com/) image with the [Hetzner DNS](https://gi
 
 Pushes to GitHub Container Registry on every push to `main` (and via **Actions → Docker publish → Run workflow**):
 
-`ghcr.io/<owner>/caddy-hetzner:latest` (also tagged with the commit SHA).
+`ghcr.io/tbd-htwg/caddy-hetzner:latest` (also tagged with the commit SHA).
 
 ## Deploy
 

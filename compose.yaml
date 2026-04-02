@@ -1,6 +1,6 @@
 services:
   caddy:
-    image: ghcr.io/cloud-application-dev-team-tbd/caddy-hetzner:latest
+    image: ghcr.io/tbd-htwg/caddy-hetzner:latest
     ports:
       - "80:80"
       - "443:443"
