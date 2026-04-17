@@ -1,5 +1,6 @@
 # Copy to Caddyfile. Mount ./static -> /srv/static and ./logs -> /var/log/caddy (see docker-compose.yml).
-# Set CADDY_DOMAIN and HETZNER_API_TOKEN for DNS-01 TLS.
+# Set CADDY_DOMAIN and GCP_PROJECT for DNS-01 TLS. Authenticate with GOOGLE_APPLICATION_CREDENTIALS
+# (see .env.example) or set gcp_application_default in the tls block to a mounted JSON key path.
 
 {
 	log {
@@ -12,7 +13,9 @@
 
 {$CADDY_DOMAIN} {
 	tls {
-		dns hetzner {env.HETZNER_API_TOKEN}
+		dns googleclouddns {
+			gcp_project {$GCP_PROJECT}
+		}
 	}
 	root * /srv/static
 	file_server
